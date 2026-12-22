@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable duel arena for autonomous bots</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">⚔</div>
+    <div>
+      <h1>BotArena</h1>
+      <p>Sealed-bid delivery duels for autonomous bots · deterministic, replayable</p>
+    </div>
+  </div>
+  <div class="rules-chip" title="The duel rules">
+    30 orders · size 1–5 · ceiling 8–28 · 24 capacity each · cost 3/unit ·
+    lowest valid bid wins · <strong>Seat 1 wins ties</strong> · same orders twice, seats swapped
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button data-tab="arena" class="tab active">⚔ Arena</button>
+  <button data-tab="replay" class="tab">⏪ Replay</button>
+  <button data-tab="leaderboard" class="tab">🏆 Leaderboard</button>
+  <button data-tab="versions" class="tab">⇄ Version comparison</button>
+  <button data-tab="developer" class="tab">⚙ Developer</button>
+</nav>
+
+<main>
+  <section id="screen-arena" class="screen active"></section>
+  <section id="screen-replay" class="screen"></section>
+  <section id="screen-leaderboard" class="screen"></section>
+  <section id="screen-versions" class="screen"></section>
+  <section id="screen-developer" class="screen"></section>
+</main>
+
+<footer>
+  BotArena runs entirely from these files — no network, no build step. Same seed + same bots = same duel log, every time.
+</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
